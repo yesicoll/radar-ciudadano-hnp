@@ -15,6 +15,6 @@ Repositorio estructurado bajo arquitectura desacoplada:
 
 ## 🚀 Plan de Desarrollo por Fases
 - [x] **Fase 1 (Semanas 1 - 2):** Análisis y Planeación del Proyecto *(En curso)*
-- [ ] **Fase 2 (Semanas 3 - 5):** Base de Datos y Panel Administrativo
+- [x] **Fase 2 (Semanas 3 - 5):** Base de Datos y Panel Administrativo
 - [ ] **Fase 3 (Semanas 6 - 9):** Desarrollo del Frontend e Integración del Sistema
 - [ ] **Fase 4 (Semanas 10 - 12):** Pruebas, Implementación y Entrega

@@ -6,10 +6,15 @@ dotenv.config();
 const { Pool } = pg;
 
 const isProduction = process.env.NODE_ENV === 'production';
+const dbUrl = process.env.DATABASE_URL || '';
+const requiresSsl =
+    isProduction ||
+    dbUrl.includes('sslmode=require') ||
+    (!dbUrl.includes('localhost') && !dbUrl.includes('127.0.0.1'));
 
 export const pool = new Pool({
-    connectionString: process.env.DATABASE_URL,
-    ssl: isProduction ? { rejectUnauthorized: false } : false,
+    connectionString: dbUrl,
+    ssl: requiresSsl ? { rejectUnauthorized: false } : false,
 });
 
 pool.on('error', (err) => {
